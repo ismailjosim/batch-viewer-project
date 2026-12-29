@@ -138,6 +138,7 @@ export const PdfPageItem: React.FC<PdfPageProps> = ({
         }
 
         textLayer.replaceChildren();
+        textLayer.style.setProperty('--scale-factor', String(viewport.scale));
         const textTask = pdfjsLib.renderTextLayer({
           textContentSource: textContent,
           container: textLayer,

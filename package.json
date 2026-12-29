@@ -1,6 +1,6 @@
 {
   "name": "batch-viewer",
-  "version": "1.4.1",
+  "version": "1.4.2",
   "description": "Fast, modern Markdown Viewer and Editor for Batch Studio",
   "main": "dist-electron/main/index.js",
   "scripts": {
